@@ -1,0 +1,14 @@
+# Telegram Bot
+aiogram==3.13.0
+
+# AI для общения
+groq==0.11.0
+
+# База данных
+sqlalchemy==2.0.36
+aiosqlite==0.20.0
+
+# Настройки и конфигурация
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-dotenv==1.0.1

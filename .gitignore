@@ -1,0 +1,10 @@
+__pycache__/
+.env
+bot_database.db
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite
+*.sqlite3
